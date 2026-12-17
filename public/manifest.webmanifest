@@ -1,0 +1,11 @@
+{
+  "name": "Business Management Suite",
+  "short_name": "BMS",
+  "description": "Business management workspace",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#142b47",
+  "icons": [{"src":"/bms-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
